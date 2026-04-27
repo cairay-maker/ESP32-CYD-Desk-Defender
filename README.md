@@ -1,4 +1,9 @@
-# ESP32-CYD-Desk-Defender
+# ESP32-CYD-Desk-Defender Cheap Yellow Discplay + Ultrsonic Sensor
+
+Connect to 
+    const char* AP_SSID = "DeskDefender";
+    const char* AP_PASS = "12345678";
+Open http://192.168.4.1/, set up Red Zone and Yellow Zone
 
 pio run --target uploadfs
 
@@ -12,4 +17,3 @@ tft.invertDisplay(false) — fixes inverted colors
 tft.pushColors(bitmap, w * h, false) — prevents double byte swap
 TJpgDec.setSwapBytes(true) — single swap in the right place
 -D TFT_RGB_ORDER=TFT_BGR in platformio.ini — fixes Red/Blue channel swap
-
